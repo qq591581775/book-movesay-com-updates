@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.0.6",
+  "versionCode": 18,
+  "versionName": "0.0.7",
   "apkUrl": "https://book.movesay.com/apk/book-movesay.apk",
-  "notes": "听书可调语速（0.5×–2.0× 滑杆），并可切换系统中文音色；语速和音色都会记住。"
+  "notes": "书架可直接导入小说：手机里的 TXT/EPUB，或粘贴小说页链接、TXT/EPUB 直链；导入后照常阅读和听书。"
 }
