@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.0.5",
-  "apkUrl": "https://book.movesay.com/apk/book-movesay-0.0.5.apk",
-  "notes": "更新通道改为站点主通道：安装包统一从 book.movesay.com 下载，公共 CDN 不再放包。"
+  "versionCode": 17,
+  "versionName": "0.0.6",
+  "apkUrl": "https://book.movesay.com/apk/book-movesay.apk",
+  "notes": "听书可调语速（0.5×–2.0× 滑杆），并可切换系统中文音色；语速和音色都会记住。"
 }
